@@ -1,0 +1,1 @@
+In Activator Mode: under Log QSO box in the modal, self-spot feature will report to pota.app api.   Enter your park number, freq, mode, comment and enter.
