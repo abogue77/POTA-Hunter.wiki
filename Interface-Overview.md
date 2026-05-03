@@ -56,7 +56,8 @@ A real-time table of active POTA activations fetched from the POTA API.
 
 **Color coding**:
 - Normal row = unworked activator
-- Highlighted row = activator already logged in this session
+- Highlighted Green = Activator already logged in this session 
+- Highlighted Blue = Radio tuned to activator 
 
 Above the table are filter controls (band, mode, hide QRT, ITU regions). Below are scan controls.
 
