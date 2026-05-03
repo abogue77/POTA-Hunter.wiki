@@ -65,6 +65,12 @@ This downloads `all_parks_ext.csv` from pota.app (~1 MB) and builds a local SQLi
 
 ---
 
+## Step 5 — Download FCC Callsign database
+
+Click on **Download (or update if already downloaded) FCC Callsign Database
+
+---
+
 ## Step 6 — Start Hunting
 
 With setup complete:
@@ -74,3 +80,4 @@ With setup complete:
 3. Make the contact, then click **LOG QSO**.
 
 That's it! See [Logging QSOs](Logging-QSOs) and [POTA Spots](POTA-Spots) for full details.
+
