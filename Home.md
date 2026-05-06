@@ -1,12 +1,47 @@
-Welcome to the POTA-Logger wiki!
+# POTA Hunter — Wiki
 
-[install.sh](vscode-webview://0smhj95nd6aki12h4fjaptp2im3uo4b3604uk3nc6st48ft4ctpu/install.sh) is created in the project root. Here's what it does:
+**POTA Hunter** is a free, open-source ham radio logging application purpose-built for [Parks on the Air (POTA)](https://parksontheair.com) activators and hunters. It runs on Windows, Linux, and macOS using only Python's standard library — no external packages required.
 
-Checks Python 3.6+ is installed, exits with a clear error if not
-Detects the distro (apt, dnf, pacman, zypper) and installs python3-tk automatically if Tkinter is missing
-Copies potahunter.pyw to ~/.local/share/potahunter/ (no root needed)
-Creates a potahunter launcher at ~/.local/bin/potahunter so the user can just type potahunter in any terminal
-Creates a .desktop entry so it appears in GNOME/KDE/XFCE app menus
-Pre-creates ~/HamLog/ for config and log files
-Warns the user if ~/.local/bin isn't on their PATH yet
-Users just run bash install.sh from the project directory. potahunter.pyw is untouched and continues to work on Windows as-is.
+---
+
+## What POTA Hunter Does
+
+- Displays **live POTA spots** from the [POTA API](https://api.pota.app) in a real-time table
+- Lets you click a spot to **auto-tune your radio** via Flrig and pre-fill the log form
+- Logs QSOs to a standard **ADIF file** that can be uploaded to POTA, LOTW, or any logging software
+- Shows active spots and your logged QSOs on an **interactive world map**
+- Supports **QRZ.com callsign lookups** to fill in operator details
+- Works as both a **hunter** (chasing activators) and an **activator** (re-spotting your own activation)
+
+---
+
+## Wiki Pages
+
+| Page | Description |
+|------|-------------|
+| [Installation](Installation) | How to install or run POTA Hunter on Windows, Linux, and macOS |
+| [Getting Started](Getting-Started) | First-launch setup: callsign, logbook, Flrig, QRZ |
+| [Interface Overview](Interface-Overview) | Tour of the main window and all panels |
+| [Logging QSOs](Logging-QSOs) | How to log contacts — manually and from spots |
+| [POTA Spots](POTA-Spots) | Real-time spot table, filters, and auto-scan |
+| [Map View](Map-View) | Interactive world map features and controls |
+| [Flrig Integration](Flrig-Integration) | Connecting to your radio through Flrig |
+| [QRZ Integration](QRZ-Integration) | Setting up QRZ.com callsign lookups |
+| [Activator Mode](Activator-Mode) | Re-spotting your own POTA activation |
+| [ADIF & Logbooks](ADIF-and-Logbooks) | Creating, opening, importing, and exporting ADIF logs |
+| [Configuration](Configuration) | All settings and config.json reference |
+| [Building from Source](Building-from-Source) | How to build the Windows EXE or install on Linux/macOS |
+| [FAQ](FAQ) | Common questions and troubleshooting |
+
+---
+
+## Quick Links
+
+- [GitHub Repository](https://github.com/abogue77/POTA-Logger)
+- [POTA Website](https://parksontheair.com)
+- [Flrig (Rig Control)](http://www.w1hkj.com/files/flrig/)
+- [QRZ.com](https://www.qrz.com)
+
+---
+
+*Current version: 2.0 — Maintained by N5EAB*
