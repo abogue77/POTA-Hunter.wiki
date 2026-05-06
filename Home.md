@@ -4,9 +4,9 @@ Welcome to the POTA-Logger wiki!
 
 Checks Python 3.6+ is installed, exits with a clear error if not
 Detects the distro (apt, dnf, pacman, zypper) and installs python3-tk automatically if Tkinter is missing
-Copies hamlog.py to ~/.local/share/hamlog/ (no root needed)
-Creates a hamlog launcher at ~/.local/bin/hamlog so the user can just type hamlog in any terminal
+Copies potahunter.pyw to ~/.local/share/potahunter/ (no root needed)
+Creates a potahunter launcher at ~/.local/bin/potahunter so the user can just type potahunter in any terminal
 Creates a .desktop entry so it appears in GNOME/KDE/XFCE app menus
 Pre-creates ~/HamLog/ for config and log files
 Warns the user if ~/.local/bin isn't on their PATH yet
-Users just run bash install.sh from the project directory. hamlog.py is untouched and continues to work on Windows as-is.
+Users just run bash install.sh from the project directory. potahunter.pyw is untouched and continues to work on Windows as-is.
