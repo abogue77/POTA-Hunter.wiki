@@ -18,7 +18,7 @@ A: Yes. Flrig integration is optional. Without it, you enter frequency and mode 
 
 **Q: Where are my log files stored?**
 
-A: In `~/HamLog/` — that's `C:\Users\<YourName>\HamLog\` on Windows, or `/home/<yourname>/HamLog/` on Linux/macOS.
+A: In `~/POTA-Hunter/` — that's `C:\Users\<YourName>\POTA-Hunter\` on Windows, or `/home/<yourname>/POTA-Hunter/` on Linux/macOS.
 
 ---
 
@@ -124,7 +124,7 @@ A: The current version uses a built-in map renderer. Third-party tile providers 
 
 **Q: Windows Defender blocks the EXE.**
 
-A: As a PyInstaller-built executable from an individual developer, the EXE may trigger SmartScreen on first run. Click **More info → Run anyway** to proceed. You can also run from source (`python hamlog.pyw`) if you prefer to avoid this entirely.
+A: As a PyInstaller-built executable from an individual developer, the EXE may trigger SmartScreen on first run. Click **More info → Run anyway** to proceed. You can also run from source (`python potahunter.pyw`) if you prefer to avoid this entirely.
 
 ---
 
